@@ -15,6 +15,8 @@
 
 ---
 
+![Preview Pixel Desktop](assets/Preview.png)
+
 ✨ **Fitur**
 
 | | |
